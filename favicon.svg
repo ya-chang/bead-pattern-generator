@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="拼豆图纸生成器">
+  <defs>
+    <linearGradient id="p" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF5E9C"/>
+      <stop offset="1" stop-color="#E11D74"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4DA3FF"/>
+      <stop offset="1" stop-color="#0A84FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="6"  y="6"  width="22" height="22" rx="7" fill="url(#p)"/>
+  <rect x="36" y="6"  width="22" height="22" rx="7" fill="url(#b)"/>
+  <rect x="6"  y="36" width="22" height="22" rx="7" fill="url(#b)"/>
+  <rect x="36" y="36" width="22" height="22" rx="7" fill="url(#p)"/>
+  <circle cx="17" cy="17" r="3.4" fill="#ffffff" opacity=".85"/>
+  <circle cx="47" cy="17" r="3.4" fill="#ffffff" opacity=".85"/>
+  <circle cx="17" cy="47" r="3.4" fill="#ffffff" opacity=".85"/>
+  <circle cx="47" cy="47" r="3.4" fill="#ffffff" opacity=".85"/>
+</svg>

@@ -1,0 +1,4 @@
+feat: 拼豆图纸生成器 · 纯前端单文件 + 明暗双主题 + SVG 图标
+
+i2tools Magic Perler 逆向复刻：Apple 设计规范（8pt 栅格 / 玻璃拟态），白+粉+蓝配色，
+明暗双主题，SVG 图标（无 emoji），纯前端单文件，SEO 元信息 + OpenGraph。

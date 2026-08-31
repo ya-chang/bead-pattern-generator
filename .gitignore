@@ -1,0 +1,7 @@
+# 本地/临时脚本与敏感文件（切勿提交）
+_*.js
+_push.json
+ghcred.txt
+*.tmp
+.DS_Store
+node_modules/
