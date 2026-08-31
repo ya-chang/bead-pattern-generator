@@ -14,6 +14,14 @@
   <img src="https://img.shields.io/badge/stack-HTML%2FCanvas%2FJS-orange.svg" alt="Stack">
   <img src="https://img.shields.io/badge/dependencies-0-brightgreen.svg" alt="Zero dependencies">
   <img src="https://img.shields.io/badge/theme-light%20%2F%20dark-9cf.svg" alt="Theme">
+  <a href="https://ya-chang.github.io/bead-pattern-generator/"><img src="https://img.shields.io/badge/在线演示-Live%20Demo-E11D74.svg" alt="Live demo"></a>
+</p>
+
+<p align="center">
+  <a href="https://ya-chang.github.io/bead-pattern-generator/">
+    <svg width="16" height="16" viewBox="0 0 16 16" style="vertical-align:-2px"><path d="M3 8a5 5 0 0 1 9-3l1 1M13 8a5 5 0 0 1-9 3l-1-1" fill="none" stroke="#0A84FF" stroke-width="1.4" stroke-linecap="round"/><circle cx="13" cy="4" r="1.3" fill="#E11D74"/><circle cx="3" cy="12" r="1.3" fill="#E11D74"/></svg>
+    <b>在线演示 / Live demo</b>：https://ya-chang.github.io/bead-pattern-generator/
+  </a>
 </p>
 
 ---
