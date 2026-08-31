@@ -1,6 +1,7 @@
 # 本地/临时脚本与敏感文件（切勿提交）
 _*.js
 _push.json
+_commit_msg.txt
 ghcred.txt
 *.tmp
 .DS_Store
